@@ -31,6 +31,7 @@ This repository fills that gap with plain-English explanations, practical checkl
 
 - `README.md` — Project overview, goals, and structure
 - `docs/hosting-basics.md` — Plain-English guide to mobile app hosting components (backend, database, auth, storage)
+- - `docs/glossary.md` — Plain-English glossary of common mobile hosting terms
 - `checklists/pre-launch-hosting.md` — Practical checklist before launching a client mobile app
 - `prompts/claude-hosting-prompts.md` — Reusable AI prompts for hosting planning, cost checks, and handoff docs
 
